@@ -1,4 +1,4 @@
 @echo off
 
-cd src/oh-my-pi
+cd oh-my-pi
 docker build -t omp .

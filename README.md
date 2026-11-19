@@ -2,7 +2,7 @@
 
 Run [Oh My Pi](https://github.com/can1357/oh-my-pi) (`omp`), a terminal-based AI coding agent, in a Docker container.
 
-- `src/oh-my-pi/` — vendored Oh My Pi source with a multi-stage `Dockerfile` (Rust napi addon → Python wheel → runtime). The build compiles `pi-natives`, so the first build is slow.
+- `oh-my-pi/` — vendored Oh My Pi source with a multi-stage `Dockerfile` (Rust napi addon → Python wheel → runtime). The build compiles `pi-natives`, so the first build is slow.
 - `bin/omp.bat` — launcher: runs the `omp` image against the current directory, with `data/` mounted as the container's `/root` (agent config, history, models).
 - `build.bat` — builds the `omp` image.
 
@@ -20,7 +20,7 @@ build.bat
 Equivalent manual command:
 
 ```sh
-cd src/oh-my-pi
+cd oh-my-pi
 docker build -t omp .
 ```
 
@@ -45,4 +45,4 @@ docker run -v <omp-docker>/data:/root \
 
 ## Updating
 
-Re-fetch/update the source in `src/oh-my-pi/`, then re-run `build.bat` (cached stages make rebuilds much faster than the first).
+Re-fetch/update the source in `oh-my-pi/`, then re-run `build.bat` (cached stages make rebuilds much faster than the first).
