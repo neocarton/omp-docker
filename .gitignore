@@ -2,3 +2,5 @@
 /.literag/
 /.idea/
 *.iml
+/bin/env.bat
+/.openacp/

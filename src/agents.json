@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "installed": {
+        "omp": {
+            "registryId": null,
+            "name": "omp",
+            "version": "unknown",
+            "distribution": "custom",
+            "command": "omp",
+            "args": [
+                "acp"
+            ],
+            "env": {},
+            "installedAt": "2026-11-22T16:49:55.651Z",
+            "binaryPath": null
+        }
+    }
+}

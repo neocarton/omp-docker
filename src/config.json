@@ -1,0 +1,19 @@
+{
+    "defaultAgent": "omp",
+    "runMode": "foreground",
+    "channels": {
+        "telegram": {
+            "enabled": true,
+            "outputMode": "medium"
+        }
+    },
+    "security": {
+        "allowedUserIds": [],
+        "maxConcurrentSessions": 5,
+        "sessionTimeoutMinutes": 120
+    },
+    "logging": {
+        "level": "info"
+    },
+    "instanceName": "Main"
+}
